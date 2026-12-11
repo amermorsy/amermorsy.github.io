@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amermorsy.github.io/sitemap-index.xml
